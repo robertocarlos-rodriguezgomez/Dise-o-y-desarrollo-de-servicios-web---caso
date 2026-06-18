@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicio de autenticacion</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="auth-panel" aria-labelledby="page-title">
+      <div class="intro">
+        <p class="eyebrow">API REST SENA</p>
+        <h1 id="page-title">Registro e inicio de sesion</h1>
+        <p class="summary">
+          Ingresa un usuario y una contraseña para registrar una cuenta o validar las credenciales con el servicio web.
+        </p>
+      </div>
+
+      <form class="auth-form" id="authForm">
+        <label for="usuario">Usuario</label>
+        <input
+          id="usuario"
+          name="usuario"
+          type="text"
+          placeholder="Ejemplo: roberto"
+          autocomplete="username"
+        >
+
+        <label for="password">Contraseña</label>
+        <input
+          id="password"
+          name="password"
+          type="password"
+          placeholder="Ejemplo: 123456"
+          autocomplete="current-password"
+        >
+
+        <div class="actions">
+          <button type="button" id="registerButton">Registrar</button>
+          <button type="submit" class="primary">Iniciar sesion</button>
+        </div>
+      </form>
+
+      <section class="response-box" aria-live="polite">
+        <span class="status-dot" id="statusDot"></span>
+        <p id="responseMessage">Esperando datos para validar.</p>
+      </section>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
